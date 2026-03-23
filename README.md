@@ -1,1 +1,1 @@
-aplicativo para salvar historico de compras de supermecado
+aplicativo para salvar historico de compras de supermercado
